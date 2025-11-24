@@ -1,7 +1,7 @@
 {
   "hosting": {
     "site": "nexteliteweb",
-    "public": "out",
+    "public": "dist",
     "ignore": [
       "firebase.json",
       "**/.*",
